@@ -2,6 +2,15 @@
 
 This is a full-stack Laravel for Go application with an Inertia + React + TypeScript + Tailwind frontend.
 
+## Product Specification
+
+This application is **FocuStack**. Its specification is `docs/FocuStack-SPEC.md` (in Japanese): the single source of truth for the product's goals, features (`FR-xx`), non-functional requirements (`NFR-xx`), screens, data sources, build order, and open questions.
+
+- Read `docs/FocuStack-SPEC.md` before planning, designing, or implementing any feature. Claude Code loads it through `CLAUDE.md`; other agents (Codex, Copilot, etc.) must open the file themselves.
+- Refer to requirements by their IDs (`FR-xx`, `NFR-xx`).
+- Anything listed in section 14 (未決事項) is undecided. Do not decide it yourself; ask the owner.
+- Never change the specification without the owner's confirmation. Mark unconfirmed proposals as 案. When a confirmed change alters the spec, update `docs/FocuStack-SPEC.md` in the same change, following section 17 (更新ルール): never reuse IDs, and add a line to the change history.
+
 ## Project Layout
 
 - `bootstrap/app.go` — Application options (`bootstrap.Options()`), routes, middleware, database drivers, migrations, seeders, commands, schedule, listeners, jobs, and services.
