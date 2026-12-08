@@ -46,6 +46,11 @@ This is a full-stack Laravel for Go application with an Inertia + React + TypeSc
 - `ActingAs` returns a new test client; reassign it (`client = client.ActingAs(&user)`) when making several requests.
 - CI (`.github/workflows/ci.yml`) runs gofmt, `go vet ./...`, `go test -race ./...`, `npm run types:check`, `npm run check`, and `npm run build`; keep all of them green.
 
+## Working With the User
+
+- Never run git commands that change the repository: `add`, `commit`, `push`, `pull`, `fetch`, `checkout`/`switch`, `merge`, `rebase`, `stash`, `branch`, `worktree`, and the like. The user does all of these. Read-only commands such as `git status`, `git diff`, and `git log` are fine. When a change is ready, stop and report what changed, the test results, and how to check it, then leave the git steps to the user.
+- Write every reply, explanation, and report to the user in Japanese.
+
 ## Skills
 
 Load the relevant skill under `.agents/skills/` when working on these areas:
