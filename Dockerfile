@@ -21,7 +21,7 @@
 # ★Goの版は 1.27.4 のように最後の番号まで書く。
 #   1.27 とだけ書くと、PCに残っている古い 1.27.x が使われ続け、
 #   「Goが古い」と言ってビルドに失敗する(人によって通ったり通らなかったりする)。
-FROM golang:1.27.4-bookworm AS base
+FROM golang:1.27.5-bookworm AS base
 
 WORKDIR /app
 
